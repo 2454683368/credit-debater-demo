@@ -4,6 +4,8 @@
 
 🔗 在线体验：https://credit-debater-demo.vercel.app
 
+[![界面截图](docs/screenshot.png)](https://credit-debater-demo.vercel.app)
+
 ## 这是什么
 科创企业的财报、税票与授信资料分散，人工复核容易遗漏。工银智审设计了七节点审查链路：
 案卷解析 → 风险预警 → 客户经理 Agent 与风控 Agent 正反质询 → 事实核查 → 偿债压力测试 → 模拟授信建议 → 人工复核签署。
