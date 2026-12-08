@@ -2,9 +2,9 @@
 
 **科技企业信贷风控与财报辅助审查多智能体原型** 的离线展示版（工行杯金融科技创新竞赛提交原型）。
 
-🔗 在线体验：https://credit-debater-demo.vercel.app
+🔗 在线体验：https://zealous-flower-091618b00.4.azurestaticapps.net
 
-[![界面截图](docs/screenshot.png)](https://credit-debater-demo.vercel.app)
+[![界面截图](docs/screenshot.png)](https://zealous-flower-091618b00.4.azurestaticapps.net)
 
 ## 这是什么
 科创企业的财报、税票与授信资料分散，人工复核容易遗漏。工银智审设计了七节点审查链路：
